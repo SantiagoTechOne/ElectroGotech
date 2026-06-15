@@ -1,0 +1,400 @@
+/* ==========================
+   ELECTROGOTECH THEME
+========================== */
+
+:root{
+    --primary: #00FFC8;
+    --primary-hover: #22E6B8;
+   --dark: #1A1F2E;
+    --white: #FFFFFF;
+    --light: #F1F5F9;
+    --border: #D1D5DB;
+}
+
+/* ==========================
+   SIDEBAR
+========================== */
+
+.sidebar{
+    background: var(--dark) !important;
+}
+
+.sidebar .nav p,
+.sidebar .nav i{
+    color: var(--white) !important;
+}
+
+.sidebar .nav li.active > a,
+.sidebar .nav li > a:hover{
+    background: var(--primary) !important;
+    color: var(--dark) !important;
+    border-radius: 12px;
+}
+
+.sidebar .nav li.active p,
+.sidebar .nav li.active i{
+    color: var(--dark) !important;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar{
+    background: white !important;
+    box-shadow: 0 2px 10px rgba(0,0,0,.08);
+}
+
+/* ==========================
+   CARDS
+========================== */
+
+.card{
+    border: none !important;
+    border-radius: 18px !important;
+    box-shadow: 0 4px 20px rgba(0,0,0,.08) !important;
+}
+
+.card-header{
+    border-radius: 18px 18px 0 0 !important;
+}
+
+.card-header-primary{
+    background: var(--dark) !important;
+}
+
+.card-header-primary .card-title{
+    color: var(--primary) !important;
+}
+
+/* ==========================
+   BOTONES
+========================== */
+
+.btn-primary{
+    background: var(--primary) !important;
+    border-color: var(--primary) !important;
+    color: var(--dark) !important;
+    font-weight: 600;
+}
+
+.btn-primary:hover{
+    background: var(--primary-hover) !important;
+    border-color: var(--primary-hover) !important;
+}
+
+.btn-success{
+    border-radius: 10px;
+}
+
+.btn-danger{
+    border-radius: 10px;
+}
+
+/* ==========================
+   INPUTS
+========================== */
+
+.form-control{
+    border-radius: 10px !important;
+}
+
+.form-control:focus{
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 0.15rem rgba(0,255,200,.25) !important;
+}
+
+/* ==========================
+   TABLAS
+========================== */
+
+.table{
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.table thead{
+    background: var(--dark);
+}
+
+.table thead th{
+    color: var(--primary) !important;
+    border: none !important;
+}
+
+.table-striped tbody tr:nth-of-type(odd){
+    background: rgba(0,255,200,.03);
+}
+
+/* ==========================
+   TITULOS
+========================== */
+
+.text-dark{
+    color: var(--dark) !important;
+}
+
+/* ==========================
+   ALERTAS
+========================== */
+
+.alert-success{
+    border-left: 4px solid var(--primary);
+}
+
+.alert-danger{
+    border-left: 4px solid #dc3545;
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+    width: 10px;
+}
+
+::-webkit-scrollbar-track{
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb{
+    background: var(--primary);
+    border-radius: 10px;
+}
+/* ===================================
+   ELECTROGOTECH SIDEBAR
+=================================== */
+
+.electrogotech-logo{
+    background: #090909 !important;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.electrogotech-logo a{
+    color: #00FFC8 !important;
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px;
+}
+
+.sidebar .nav-item{
+    margin: 6px 10px;
+}
+
+.sidebar .nav-link{
+    border-radius: 12px !important;
+    transition: all .3s ease;
+}
+
+.sidebar .nav-link:hover{
+    transform: translateX(5px);
+}
+
+/* ===================================
+   NAVBAR
+=================================== */
+
+.navbar-brand{
+    font-weight: 700 !important;
+    color: #090909 !important;
+}
+
+.navbar{
+    border-radius: 15px !important;
+    margin: 10px !important;
+}
+
+/* ===================================
+   TABLAS
+=================================== */
+
+.table{
+    background: white;
+}
+
+.table tbody tr{
+    transition: .2s;
+}
+
+.table tbody tr:hover{
+    background: rgba(0,255,200,.08);
+}
+
+/* ===================================
+   BOTONES
+=================================== */
+
+.btn{
+    border-radius: 12px !important;
+    text-transform: none !important;
+    font-weight: 600;
+}
+
+/* ===================================
+   CARDS
+=================================== */
+
+.card:hover{
+    transform: translateY(-2px);
+    transition: .25s;
+}
+
+/* ===================================
+   CONTENIDO
+=================================== */
+
+.content{
+    background: #F5F7FA;
+    min-height: 100vh;
+}
+
+.sidebar .nav-link{
+    display: flex !important;
+    align-items: center !important;
+    gap: 14px !important;
+    padding: 14px 18px !important;
+}
+
+.sidebar .nav-link i{
+    font-size: 18px !important;
+    width: 24px;
+    text-align: center;
+}
+
+.sidebar .nav-link p{
+    margin: 0 !important;
+    font-size: 14px !important;
+    font-weight: 500;
+}
+.electrogotech-logo{
+    background: linear-gradient(
+        135deg,
+        #090909,
+        #151515
+    ) !important;
+
+    padding: 22px 10px !important;
+
+    border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.electrogotech-logo{
+    padding: 18px 15px !important;
+}
+
+.electrogotech-logo a{
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    gap: 14px !important;
+
+    width: 100%;
+
+    text-decoration: none !important;
+}
+
+.logo-text{
+    color: #FFFFFF !important;
+
+    font-size: 18px !important;
+
+    font-weight: 700 !important;
+
+    letter-spacing: .8px;
+
+    line-height: 1;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    display: flex;
+    align-items: center;
+}
+
+.logo-icon{
+    color: #00FFC8;
+    font-size: 28px;
+}
+
+.logo-badge{
+    min-width: 42px;
+    width: 42px;
+    height: 42px;
+
+    flex-shrink: 0;
+
+    border-radius: 12px;
+
+    background: linear-gradient(
+        135deg,
+        #00FFC8,
+        #00d9aa
+    );
+
+    color: #090909;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 16px;
+    font-weight: 800;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,.25);
+}
+
+.sidebar .nav-link:hover{
+    background: rgba(0,255,200,.12) !important;
+}
+
+.sidebar .nav-item.active .nav-link{
+    background: #00FFC8 !important;
+    color: #090909 !important;
+
+    box-shadow: 0 4px 15px rgba(0,255,200,.25);
+}
+
+::-webkit-scrollbar{
+    width: 10px;
+    height: 10px;
+}
+
+::-webkit-scrollbar-track{
+    background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb{
+    background: #090909;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background: #222;
+}
+.btn-success{
+    background: #6B7280 !important;
+    border-color: #6B7280 !important;
+    color: white !important;
+}
+
+.btn-success:hover{
+    background: #4B5563 !important;
+    border-color: #4B5563 !important;
+}
+.btn-primary{
+    background: #00FFC8 !important;
+    color: #1A1F2E !important;
+}
+
+.btn-danger{
+    background: #EF4444 !important;
+    border-color: #EF4444 !important;
+}
+
+.btn-danger:hover{
+    background: #DC2626 !important;
+    border-color: #DC2626 !important;
+}
